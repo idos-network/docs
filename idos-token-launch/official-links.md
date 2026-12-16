@@ -12,4 +12,6 @@
 
 **Official trading venues**
 
-<table><thead><tr><th width="220">Venue</th><th>Link</th></tr></thead><tbody><tr><td><strong>OKX Boost</strong></td><td><a href="https://web3.okx.com/boost/x-launch/idos">https://web3.okx.com/boost/x-launch/idos</a></td></tr><tr><td><strong>Kraken</strong></td><td><a href="https://www.kraken.com/prices/idos">https://www.kraken.com/prices/idos</a></td></tr><tr><td><strong>Gate</strong></td><td><a href="https://www.gate.com/trade/IDOS_USDT">https://www.gate.com/trade/IDOS_USDT</a></td></tr><tr><td><strong>KuCoin</strong></td><td><a href="https://www.kucoin.com/trade/IDOS-USDT">https://www.kucoin.com/trade/IDOS-USDT</a></td></tr><tr><td><strong>Revolut</strong></td><td>Revolut App</td></tr></tbody></table>
+<table><thead><tr><th width="220">Venue</th><th>Link</th></tr></thead><tbody><tr><td><strong>Kraken</strong></td><td><a href="https://www.kraken.com/prices/idos">https://www.kraken.com/prices/idos</a></td></tr><tr><td><strong>Gate</strong></td><td><a href="https://www.gate.com/trade/IDOS_USDT">https://www.gate.com/trade/IDOS_USDT</a></td></tr><tr><td><strong>Revolut</strong></td><td>Revolut App</td></tr></tbody></table>
+
+MEXC delisted IDOS in June 2026, and KuCoin delisted it on December 7, 2026.
